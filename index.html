@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Perla de Caballito · Panadería y Confitería</title>
+<meta name="description" content="Más de 30 años horneando tradición en Caballito: panadería artesanal, facturas y servicios de lunch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: { crema:'#FAF6F0', cacao:'#2B1E16', oro:'#C88A36', terra:'#A64B2A' },
+    fontFamily: { serif:['"Playfair Display"','Georgia','serif'], sans:['"Plus Jakarta Sans"','system-ui','sans-serif'] }
+  } }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background:#FAF6F0; color:#2B1E16; }
+  .img-bg { background:#e9dcc8; }
+  .card:hover img { transform: scale(1.06); }
+  .card img { transition: transform .6s ease; }
+  .reveal { opacity:0; transform:translateY(22px); transition:all .8s ease; }
+  .reveal.show { opacity:1; transform:none; }
+  .grain { background-image: radial-gradient(rgba(200,138,54,.12) 1px, transparent 1px); background-size: 18px 18px; }
+</style>
+</head>
+<body class="font-sans antialiased">
+
+<!-- NAVBAR -->
+<header id="nav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#inicio" class="font-serif text-xl font-bold text-white" id="logo">La Perla <span class="text-oro">·</span> Caballito</a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-white/90" id="links">
+      <a href="#especialidades" class="hover:text-oro transition">Especialidades</a>
+      <a href="#lunch" class="hover:text-oro transition">Servicio de Lunch</a>
+      <a href="#nosotros" class="hover:text-oro transition">Nosotros</a>
+      <a href="#ubicacion" class="hover:text-oro transition">Ubicación</a>
+    </nav>
+    <a href="https://wa.me/5491165708809?text=Hola%20La%20Perla,%20quiero%20hacer%20una%20consulta%20/%20pedido" target="_blank" rel="noopener" class="hidden md:inline-block bg-oro hover:bg-terra text-white text-sm font-semibold px-5 py-2.5 rounded-full transition">Encargar por WhatsApp</a>
+    <button id="burger" class="md:hidden text-white p-2" aria-label="Menú">
+      <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h18M4 13h18M4 19h18"/></svg>
+    </button>
+  </div>
+  <div id="mobile" class="hidden md:hidden bg-cacao text-white px-5 pb-5 pt-2 space-y-3 text-sm font-medium">
+    <a href="#especialidades" class="block py-1">Especialidades</a>
+    <a href="#lunch" class="block py-1">Servicio de Lunch</a>
+    <a href="#nosotros" class="block py-1">Nosotros</a>
+    <a href="#ubicacion" class="block py-1">Ubicación</a>
+    <a href="https://wa.me/5491165708809?text=Hola%20La%20Perla,%20quiero%20hacer%20una%20consulta%20/%20pedido" target="_blank" rel="noopener" class="block text-center bg-oro text-white font-semibold px-5 py-3 rounded-full">Encargar por WhatsApp</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="inicio" class="relative min-h-screen flex items-center bg-cacao">
+  <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1800&q=80" alt="Medialunas recién horneadas" class="absolute inset-0 w-full h-full object-cover opacity-50" onerror="this.style.display='none'">
+  <div class="absolute inset-0 bg-gradient-to-r from-cacao via-cacao/80 to-transparent"></div>
+  <div class="relative max-w-6xl mx-auto px-5 pt-28 pb-20">
+    <p class="inline-block text-[11px] sm:text-xs tracking-[.18em] font-semibold text-oro border border-oro/50 rounded-full px-4 py-2 mb-7">GRAL. MARTÍN DE GAINZA 1002 · CABALLITO · +30 AÑOS EN EL BARRIO</p>
+    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.1] max-w-3xl">El sabor de la panadería de siempre, <span class="text-oro italic">recién salido del horno.</span></h1>
+    <p class="mt-6 text-lg text-white/85 max-w-xl leading-relaxed">Pan casero, facturas de manteca, tortas artesanales y servicios de lunch completos para tus reuniones.</p>
+    <div class="mt-9 flex flex-wrap gap-4">
+      <a href="https://wa.me/5491165708809?text=Hola%20La%20Perla,%20quiero%20hacer%20una%20consulta%20/%20pedido" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-oro hover:bg-terra text-white font-semibold px-7 py-4 rounded-full transition shadow-lg shadow-black/30">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A10 10 0 1 1 12 22zm5.5-7.5c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1 2.9 1.2 3.1 2.1 3.2 5.1 4.5c1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4s-.3-.2-.6-.3z"/></svg>
+        Hacer una consulta o pedido
+      </a>
+      <a href="#especialidades" class="inline-flex items-center border border-white/40 text-white font-semibold px-7 py-4 rounded-full hover:bg-white/10 transition">Ver especialidades</a>
+    </div>
+  </div>
+</section>
+
+<!-- ESPECIALIDADES -->
+<section id="especialidades" class="py-24 grain">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <p class="text-terra text-xs tracking-[.2em] font-semibold">DEL HORNO AL MOSTRADOR</p>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-3">Nuestros Clásicos de Mostrador</h2>
+      <p class="mt-4 text-cacao/70">Todo lo que te hace volver: elaborado a diario, con manteca de verdad y el oficio de toda la vida.</p>
+    </div>
+
+    <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <article class="card reveal bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+        <div class="img-bg h-48 overflow-hidden"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="Medialunas y facturas" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none'"></div>
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="font-serif text-xl font-bold">Facturas y Cremonas Rellenas</h3>
+          <p class="mt-2 text-sm text-cacao/70 leading-relaxed flex-1">Medialunas de manteca y grasa, cremonas hojaldradas rellenas y criollitos crocantes.</p>
+          <a href="https://wa.me/5491165708809?text=Hola%20La%20Perla,%20quiero%20consultar%20por%20facturas%20y%20cremonas" target="_blank" rel="noopener" class="mt-5 text-sm font-semibold text-terra hover:text-oro transition">Consultar →</a>
+        </div>
+      </article>
+
+      <article class="card reveal bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+        <div class="img-bg h-48 overflow-hidden"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="Pan de campo artesanal" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none'"></div>
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="font-serif text-xl font-bold">Panadería Artesanal</h3>
+          <p class="mt-2 text-sm text-cacao/70 leading-relaxed flex-1">Pan caserito del día, flautitas, figacitas y panes saborizados.</p>
+          <a href="https://wa.me/5491165708809?text=Hola%20La%20Perla,%20quiero%20consultar%20por%20panader%C3%ADa" target="_blank" rel="noopener" class="mt-5 text-sm font-semibold text-terra hover:text-oro transition">Consultar →</a>
+        </div>
+      </article>
+
+      <article class="card reveal bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+        <div class="img-bg h-48 overflow-hidden"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Torta de confitería" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none'"></div>
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="font-serif text-xl font-bold">Pastelería y Tortas</h3>
+          <p class="mt-2 text-sm text-cacao/70 leading-relaxed flex-1">Torta de copitos de dulce de leche, tartas frutales, masas finas y secas.</p>
+          <a href="https://wa.me/5491165708809?text=Hola%20La%20Perla,%20quiero%20consultar%20por%20tortas%20y%20pasteler%C3%ADa" target="_blank" rel="noopener" class="mt-5 text-sm font-semibold text-terra hover:text-oro transition">Consultar →</a>
+        </div>
+      </article>
+
+      <article class="card reveal bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+        <div class="img-bg h-48 overflow-hidden"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80" alt="Sándwiches de miga" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none'"></div>
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="font-serif text-xl font-bold">Sándwiches de Miga</h3>
+          <p class="mt-2 text-sm text-cacao/70 leading-relaxed flex-1">Triples frescos elaborados en el día con fiambres seleccionados.</p>
+          <a href="https://wa.me/5491165708809?text=Hola%20La%20Perla,%20quiero%20consultar%20por%20s%C3%A1ndwiches%20de%20miga" target="_blank" rel="noopener" class="mt-5 text-sm font-semibold text-terra hover:text-oro transition">Consultar →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- LUNCH -->
+<section id="lunch" class="px-5 pb-24">
+  <div class="max-w-6xl mx-auto relative overflow-hidden rounded-3xl bg-cacao reveal">
+    <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=1600&q=80" alt="" class="absolute inset-0 w-full h-full object-cover opacity-25" onerror="this.style.display='none'">
+    <div class="relative grid md:grid-cols-5 gap-8 items-center p-8 sm:p-14">
+      <div class="md:col-span-3">
+        <p class="text-oro text-xs tracking-[.2em] font-semibold">PARA CELEBRAR COMO CORRESPONDE</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-3 leading-tight">Servicio de Lunch para Eventos</h2>
+        <p class="mt-4 text-white/80 leading-relaxed max-w-xl">Armamos presupuestos a medida para cumpleaños, reuniones familiares y oficinas en Caballito. Contanos cuántos son y qué ocasión es, y nosotros nos encargamos del resto.</p>
+      </div>
+      <div class="md:col-span-2 md:text-right">
+        <a href="https://wa.me/5491165708809?text=Hola%20La%20Perla,%20quiero%20pedir%20un%20presupuesto%20de%20lunch%20para%20un%20evento" target="_blank" rel="noopener" class="inline-block bg-oro hover:bg-terra text-white font-semibold px-8 py-4 rounded-full transition shadow-lg shadow-black/30">Pedir presupuesto por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros" class="pb-24">
+  <div class="max-w-4xl mx-auto px-5 text-center reveal">
+    <p class="text-terra text-xs tracking-[.2em] font-semibold">NUESTRA HISTORIA</p>
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-3">Más de 30 años horneando tradición</h2>
+    <p class="mt-5 text-cacao/75 leading-relaxed text-lg">En La Perla de Caballito amasamos cada día con la misma dedicación de siempre. Somos parte de la esquina, del desayuno de los vecinos y de las mesas dulces de tantas celebraciones del barrio.</p>
+    <div class="mt-10 grid grid-cols-3 gap-4 max-w-xl mx-auto">
+      <div><p class="font-serif text-3xl font-bold text-oro">+30</p><p class="text-xs text-cacao/60 mt-1">años en el barrio</p></div>
+      <div><p class="font-serif text-3xl font-bold text-oro">7:00</p><p class="text-xs text-cacao/60 mt-1">abrimos con pan caliente</p></div>
+      <div><p class="font-serif text-3xl font-bold text-oro">100%</p><p class="text-xs text-cacao/60 mt-1">elaboración artesanal</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- UBICACIÓN -->
+<section id="ubicacion" class="bg-white py-24">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <p class="text-terra text-xs tracking-[.2em] font-semibold">VISITANOS</p>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-3">Ubicación, horarios y contacto</h2>
+    </div>
+    <div class="mt-12 grid lg:grid-cols-2 gap-8 reveal">
+      <div class="space-y-6">
+        <div class="bg-crema rounded-2xl p-6">
+          <h3 class="font-serif text-lg font-bold">Dirección</h3>
+          <p class="mt-1 text-cacao/75">Gral. Martín de Gainza 1002, Caballito, CABA.</p>
+        </div>
+        <div class="bg-crema rounded-2xl p-6">
+          <h3 class="font-serif text-lg font-bold">Horarios</h3>
+          <ul class="mt-2 space-y-2 text-cacao/75 text-sm">
+            <li class="flex justify-between border-b border-cacao/10 pb-2"><span>Lunes</span><span class="font-semibold">7:00 a 13:00 hs</span></li>
+            <li class="flex justify-between border-b border-cacao/10 pb-2"><span>Martes a Sábados</span><span class="font-semibold">7:00 a 20:00 hs</span></li>
+            <li class="flex justify-between"><span>Domingos</span><span class="font-semibold">7:00 a 19:00 hs</span></li>
+          </ul>
+        </div>
+        <div class="bg-crema rounded-2xl p-6">
+          <h3 class="font-serif text-lg font-bold">WhatsApp directo</h3>
+          <p class="mt-1 text-cacao/75">+54 9 11 6570-8809</p>
+          <a href="https://wa.me/5491165708809?text=Hola%20La%20Perla,%20quiero%20hacer%20una%20consulta%20/%20pedido" target="_blank" rel="noopener" class="inline-block mt-4 bg-terra hover:bg-oro text-white text-sm font-semibold px-6 py-3 rounded-full transition">Escribinos</a>
+        </div>
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-lg min-h-[360px] bg-crema">
+        <iframe title="Mapa de La Perla de Caballito" src="https://www.google.com/maps?q=Gral.+Mart%C3%ADn+de+Gainza+1002,+Caballito,+Buenos+Aires&output=embed" class="w-full h-full min-h-[360px] border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-cacao text-white/70 text-sm">
+  <div class="max-w-6xl mx-auto px-5 py-10 flex flex-col sm:flex-row items-center justify-between gap-3">
+    <p class="font-serif text-lg text-white">La Perla <span class="text-oro">·</span> Caballito</p>
+    <p>Gral. Martín de Gainza 1002, Caballito · © <span id="year"></span></p>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOTANTE -->
+<a href="https://wa.me/5491165708809?text=Hola%20La%20Perla,%20quiero%20hacer%20una%20consulta%20/%20pedido" target="_blank" rel="noopener" aria-label="WhatsApp" class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-xl hover:scale-110 transition">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A10 10 0 1 1 12 22zm5.5-7.5c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1 2.9 1.2 3.1 2.1 3.2 5.1 4.5c1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4s-.3-.2-.6-.3z"/></svg>
+</a>
+
+<script>
+  // Navbar: transparente sobre el hero, cacao al hacer scroll
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('bg-cacao/95', window.scrollY > 40);
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+  nav.classList.add('backdrop-blur');
+
+  // Menú mobile
+  const mobile = document.getElementById('mobile');
+  document.getElementById('burger').addEventListener('click', () => mobile.classList.toggle('hidden'));
+  mobile.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobile.classList.add('hidden')));
+
+  // Animación de aparición
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } }), {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
